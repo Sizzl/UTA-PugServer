@@ -1,0 +1,10 @@
+# Identifier
+InstaGibPlus
+
+#########################################################################################################################################################################
+# Type		Class Name									Property Name											Condition		Property Type		Property Value		#
+#########################################################################################################################################################################
+ALLOW		LeagueAS140Plus_main-e459d6e7.*								*														EQ				STRING				*
+ALLOW		LeagueAS140Plus_main-e459d6e7.*								*														EQ				INT					*
+ALLOW		LeagueAS140Plus_main-e459d6e7.*								*														EQ				FLOAT				*
+ALLOW		LeagueAS140Plus_main-e459d6e7.*								*														EQ				BOOL				*
