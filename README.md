@@ -29,8 +29,8 @@ ServerActors=LeagueAS-SP.ServerUplink MasterServerAddress=unreal.epicgames.com M
 ServerActors=LeagueAS-SP.ServerUplink MasterServerAddress=master0.gamespy.com MasterServerPort=27900
 ; ** Keep remaining actors, but also add these: **
 ServerActors=MonsterAnnouncerLA.MA_ServerActor
-ServerActors=PugStats.PugLink
-ServerActors=PugStats.SmartPUG_SA
+ServerActors=UTAS140-SP.GameLink
+ServerActors=UTAS140-SP.SmartAS_SA
 ServerActors=UTStatsBeta4_2a.UTStatsSA
 ServerActors=BallFiXstic.FixTele
 ServerActors=ColderSteelFix.ColderSteelFix
@@ -40,7 +40,7 @@ ServerActors=LeagueAS140+++.ModernUTSupport
 ServerActors=ServerCrashFix_v11.SCFActor
 
 ; ** Server setup tool, be sure to change the LinkPassword and ListenPort values **
-[PugStats.PugLink]
+[UTAS140-SP.GameLink]
 bDoDataLink=True
 LinkPassword=SOMESECUREPASSWORDHERE
 LoggedInIP=0
@@ -155,7 +155,7 @@ Enabled=False
 [UTStatsBeta4_2a.UTStats]
 bEnabled=True
 
-[SmartAS_101.SmartAS_Mutator]
+[UTAS140-SP.SmartAS_Mutator]
 bEnabled=True
 bDebug=False
 MapSequence=
